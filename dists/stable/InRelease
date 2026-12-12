@@ -5,35 +5,35 @@ Origin: Franz
 Label: Franz
 Suite: stable
 Codename: stable
-Date: Sat, 28 Nov 2026 18:09:12 UTC
+Date: Sat, 12 Dec 2026 20:39:00 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Franz APT repository — signed .deb channel for Linux auto-updates
 MD5Sum:
- 285f42444e9c1b8d5c2e3ec7cc4b1c21 856 main/binary-amd64/Packages
- 6f5f1abed50255026ca9fcbc884f415b 563 main/binary-amd64/Packages.gz
+ a8e32be324e11e1bb8a8314b708dcc4a 856 main/binary-amd64/Packages
+ 9fb2a57e350c9e768b6710c46a6764d4 562 main/binary-amd64/Packages.gz
  ffc27204eb55a8345bd54e629b5bb2dd 160 main/binary-amd64/Release
- bb0185e58df34e1b04140b426f3977e3 856 main/binary-arm64/Packages
- f44e38120c67211f144436049e4173d4 560 main/binary-arm64/Packages.gz
+ ed80687e0e7900e788b99fae0a02d442 856 main/binary-arm64/Packages
+ eacee56c5c3f1df6d47c70845e1e0393 564 main/binary-arm64/Packages.gz
  dc893bc6cadde4fb1cc5522d0515e364 160 main/binary-arm64/Release
 SHA1:
- 352a0f7f135dde850d9fced8617b7b40cab75ce9 856 main/binary-amd64/Packages
- 0614d8980cf980978123accbcc53b7539af4be5c 563 main/binary-amd64/Packages.gz
+ 5f9cce7d5ac94103d62569c96667d1d5cc6bf276 856 main/binary-amd64/Packages
+ cbd550d82574e766a092bb50df564872a2d08f90 562 main/binary-amd64/Packages.gz
  1b18a18c80009fcaf8f1f520bcc248eda689d2a8 160 main/binary-amd64/Release
- 87bb367fb2b52f21ab5c5725b519304160836f5e 856 main/binary-arm64/Packages
- 0c4a45af4eb57b0c446afb2148f0a2ad74084ffd 560 main/binary-arm64/Packages.gz
+ b88395354a7ca9b3a24e615466b14108d0558935 856 main/binary-arm64/Packages
+ d607f30157992838861e69514866d4d7d12db661 564 main/binary-arm64/Packages.gz
  8a894ac02833e1a632fb3bc7e3254e4dba00c337 160 main/binary-arm64/Release
 SHA256:
- dfc660a7cc7283d474819239e3022bf1f8ad6abb7ba0f881bbe1adf50de4b5f3 856 main/binary-amd64/Packages
- 572c5fff8bc1cbb002dbc63da98b7cbcd8b5b1c8416d5b097b7b115af6793105 563 main/binary-amd64/Packages.gz
+ ed6acc78479d348ad5015465c0024fc846f283c401772166c358a2b52fc09728 856 main/binary-amd64/Packages
+ 52963fc5f2972d88761d1aaf4a1b62a5c902c111cd645000550a135ec65fa088 562 main/binary-amd64/Packages.gz
  9b43f00357affa869f39fe825abe24a376a222a05a2c795a9d90d721899ded1f 160 main/binary-amd64/Release
- 0a001743ecdd86f5fe8e1c118ca6912113af867d67e590bc05d155eea18303b7 856 main/binary-arm64/Packages
- e5ad25b89f483f6497d5b1e87e0004900e79ff011506358c3eb802bb7f93697f 560 main/binary-arm64/Packages.gz
+ 86c0c356171347873d04cbf60421c17a695a289c7798e799f59f19890d98dd5c 856 main/binary-arm64/Packages
+ 5e47d4dfe6b29788b8c916d1416c347a70f835a371725a9d6b94d87385cd7264 564 main/binary-arm64/Packages.gz
  9833f81dad26a3e2b45974afa4f7d9690da8eac713280e9af80068da23cbe992 160 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSI311G9M1p7W/rJi3fW5ceBvtQqQUCawsYyAAKCRDfW5ceBvtQ
-qZNXAQDUS0OMS5hdzXGyAA9x6iLY5vzXBtqbRh5Tq7cTY+PJXQD9HRzLSIHZij4x
-pAtdrGosCfzOCJv521YKaztgRb1dWws=
-=1YJE
+iHUEARYKAB0WIQSI311G9M1p7W/rJi3fW5ceBvtQqQUCax2w5AAKCRDfW5ceBvtQ
+qRKhAP9uJcusUj8vZ4ZHlUqPu3MHIkys7OJrjui3zAu52a0KDAD7BS8lHwK1isse
+JzwsZrgnxjynwzaXe+OOwtUpsCnHIgY=
+=zFsr
 -----END PGP SIGNATURE-----
