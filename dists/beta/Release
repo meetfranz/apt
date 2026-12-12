@@ -2,28 +2,28 @@ Origin: Franz
 Label: Franz
 Suite: beta
 Codename: beta
-Date: Wed, 25 Nov 2026 21:38:23 UTC
+Date: Sat, 12 Dec 2026 20:32:39 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Franz APT repository — beta prerelease channel
 MD5Sum:
- 8f2ba5b99b344e3c1c933a9db62a681e 870 main/binary-amd64/Packages
- 664cc28a1f8b3bf8e948944f545026e1 572 main/binary-amd64/Packages.gz
+ ece2b667561121f148b55e65b0a7fc39 870 main/binary-amd64/Packages
+ 13b021d4e0624f6e0fc47f3d21bf1841 571 main/binary-amd64/Packages.gz
  0260b1815cd6003ebee94f7d3d81e9b2 139 main/binary-amd64/Release
- 552f0f4f0c0ff5096e1dddf607271b19 870 main/binary-arm64/Packages
- 3ca25e4e0409a188b54a3f57d7bd0ea8 567 main/binary-arm64/Packages.gz
+ b341bc881096ab63fc8efcb46a0b7709 870 main/binary-arm64/Packages
+ 46458623bc07e070a6c3109d2b61e154 573 main/binary-arm64/Packages.gz
  722f14c813b593bc7932f17b4106ffed 139 main/binary-arm64/Release
 SHA1:
- b6241b1e1ba77cb89310bde8266905725719ec5d 870 main/binary-amd64/Packages
- 386afa9f2f53e6a86dd35c159eb8cb6c3fcdab3b 572 main/binary-amd64/Packages.gz
+ f4532ce548ebd118dfeccfd3886fc33950c57557 870 main/binary-amd64/Packages
+ 08ddcde6d1179c8fd513f0e2c173f2f26cb57d0c 571 main/binary-amd64/Packages.gz
  b66dbd66b37b7fe145f3e9546ecda4295c315f81 139 main/binary-amd64/Release
- 356f062ef89a8c069b5c165a231756dd845568d6 870 main/binary-arm64/Packages
- 1da79cfca21d9ca8895c5062e77676739339fa18 567 main/binary-arm64/Packages.gz
+ b15acce96decb37d3616565b74be9501b5e93fb8 870 main/binary-arm64/Packages
+ e32bc0b315d7c7d7e0b2721b2eedfe395898db6c 573 main/binary-arm64/Packages.gz
  a97e497311e42d8ff56f291a4662f9f42a7ade60 139 main/binary-arm64/Release
 SHA256:
- 65212cd7a53ccba2f4c212b0ce26a62e55a950eb1132c9819804d5034dd29fe1 870 main/binary-amd64/Packages
- 6428ad955c464d7bc8bde5df29c2c966265e42ea6a8258aff24e99e83fd757f2 572 main/binary-amd64/Packages.gz
+ d5d9249843cb96c7bb62b504709b3785795e48370f4490c479770d6123adec98 870 main/binary-amd64/Packages
+ 9adb3a57a615daef8b99c4f0f3b8b4538597c1d1e40e73de2e7ca67e49ee9cab 571 main/binary-amd64/Packages.gz
  858eb789949ad595a316e3fd1c2e0d1b0fddf980f236a4313c55e21afb312f38 139 main/binary-amd64/Release
- 3fdfe7847ad9093e0c2ae2ed6e87da75aa61bed5052274e8529e19d4c1fd57f2 870 main/binary-arm64/Packages
- cb8898b34a079c596c92e3b90ad11e8b04e8c57e6948ab139cb9ca577b17bcb5 567 main/binary-arm64/Packages.gz
+ fc7c5421c95cf35b780f55f3dc15cd9f99b69559465468342f8d74b67f811792 870 main/binary-arm64/Packages
+ 741901a47d388257e52e254a30ef334af8b81d01a94557c98834fc8461f9f0ce 573 main/binary-arm64/Packages.gz
  50648ed0d4b43332007291d2b0d8823c77a62b5a8c52961358b61ae9d62db6d9 139 main/binary-arm64/Release

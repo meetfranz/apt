@@ -1,20 +1,20 @@
 Package: franz
-Version: 6.12.0~beta.1
+Version: 6.13.0~beta.2
 License: unknown
 Vendor: meetfranz.com
 Architecture: arm64
 Maintainer: meetfranz.com
-Installed-Size: 1344713
+Installed-Size: 1351247
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
 Homepage: https://meetfranz.com
 Priority: optional
 Section: default
-Filename: pool/main/f/franz/franz_6.12.0~beta.1_arm64.deb
-Size: 406501240
-SHA256: dd318c93fe99d555a999a8fdc5e24be7a4f813e93567326431e6f2211247348a
-SHA1: 17afea043e48755a04fbb0cfa0039606fbeb4e32
-MD5sum: b0c56c31f535f635fd340e5bece5c31d
+Filename: pool/main/f/franz/franz_6.13.0~beta.2_arm64.deb
+Size: 403640880
+SHA256: 5c4fc6808a83dd226164ce5e5f59bf4b2b71eac7ca6427d633a25a10fe646ba6
+SHA1: 8c58450319487b204055773c355ecb211098f12e
+MD5sum: 0a384c7d4c49435243fc2e639063852e
 Description: Messaging app for WhatsApp, Slack, Telegram, and many more
   Franz is a desktop messaging aggregator that unifies WhatsApp, Slack, Telegram, Discord, Signal, and many other services into a single workspace, with AI-assisted email triage, todos, and notifications.
 
